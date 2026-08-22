@@ -1,0 +1,7 @@
+﻿"TimeCreated","EventID","Account","AccountDomain","LogonType","Workstation","SourceAddress","SourcePort","Status","SubStatus","LogonProcess","AuthenticationPackage","ProcessID","ProcessName"
+"8/21/2026 3:25:28 PM","4625","labuser","WIN-JII6AQ6VNKH","2","WIN-JII6AQ6VNKH","127.0.0.1","0","0xc000006d","0xc000006a","User32 ","Negotiate","0x60c","C:\Windows\System32\svchost.exe"
+"8/21/2026 3:25:32 PM","4625","labuser","WIN-JII6AQ6VNKH","2","WIN-JII6AQ6VNKH","127.0.0.1","0","0xc000006d","0xc000006a","User32 ","Negotiate","0x60c","C:\Windows\System32\svchost.exe"
+"8/21/2026 3:25:35 PM","4625","labuser","WIN-JII6AQ6VNKH","2","WIN-JII6AQ6VNKH","127.0.0.1","0","0xc000006d","0xc000006a","User32 ","Negotiate","0x60c","C:\Windows\System32\svchost.exe"
+"8/21/2026 3:25:38 PM","4625","labuser","WIN-JII6AQ6VNKH","2","WIN-JII6AQ6VNKH","127.0.0.1","0","0xc000006d","0xc000006a","User32 ","Negotiate","0x60c","C:\Windows\System32\svchost.exe"
+"8/21/2026 3:25:42 PM","4625","labuser","WIN-JII6AQ6VNKH","2","WIN-JII6AQ6VNKH","127.0.0.1","0","0xc000006d","0xc000006a","User32 ","Negotiate","0x60c","C:\Windows\System32\svchost.exe"
+"8/21/2026 3:25:47 PM","4624","labuser","WIN-JII6AQ6VNKH","2","WIN-JII6AQ6VNKH","127.0.0.1","0",,,"User32 ","Negotiate","0x60c","C:\Windows\System32\svchost.exe"
