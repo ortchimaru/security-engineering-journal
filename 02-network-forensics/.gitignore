@@ -1,0 +1,22 @@
+# Packet captures
+*.pcap
+*.pcapng
+*.cap
+
+# Download archives
+*.zip
+*.7z
+*.rar
+
+# Extracted network objects
+extracted/
+payloads/
+objects/
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+
